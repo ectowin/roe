@@ -7,19 +7,17 @@ ROE is a novel encoding framework designed to minimize cross-rack traffic during
 
 The repository is organized as follows:
 
-* `prototype/`: 
-    * `project/`: Source code for the system modules.
-        * `src/coordinator`: Metadata management and global scheduling.
-        * `src/datanode`: Data storage nodes.
-        * `src/proxy`: Handles client requests and encoding/repair logic.
-        * `src/client`: Client interface for testing.
-        * `src/ec`: Erasure coding libraries (LRC, PC, RS).
-        * `conf/`: Configuration files (e.g., `clusterinfo.xml`, `config.ini`).
-    * `tools/`: Python scripts for generating test data and automation (`generator_file.py`, etc.).
-    * `scripts/`: Shell scripts for easy deployment and testing.
-        * `install_third_party.sh`: Script to install dependencies.
-        * `exp.sh`: Main script to run experiments.
-        * `check.sh`: Script to verify data integrity or experiment results.
+* `project/`: Source code for the system modules.
+    * `src/coordinator`: Metadata management and global scheduling.
+    * `src/datanode`: Data storage nodes.
+    * `src/proxy`: Handles client requests and encoding/repair logic.
+    * `src/client`: Client interface for testing.
+    * `src/ec`: Erasure coding libraries (LRC, PC, RS).
+    * `conf/`: Configuration files (e.g., `clusterinfo.xml`, `config.ini`).
+* `tools/`: Python scripts for generating test data and automation (`generator_file.py`, etc.).
+* `install_third_party.sh`: Script to install dependencies.
+* `exp.sh`: Main script to run experiments.
+* `check.sh`: Script to verify data integrity or experiment results.
 
 ## 🛠️ Prerequisites
 
@@ -46,14 +44,13 @@ The repository is organized as follows:
 We provide a script to automatically install and configure the required third-party libraries.
 
 ```bash
-cd prototype
 sh install_third_party.sh
 ```
 
 ### Compile the Project
 
 ```bash
-cd prototype/project
+cd project
 sh compile.sh
 ```
 
@@ -88,7 +85,7 @@ Then, configure the erasure coding scheme in 𝑐𝑜𝑛𝑓𝑖𝑔.𝑖𝑛�
 * Generate xml file for cluster information and shell files for run
 
 ```bash
-cd tools/
+cd tools
 python generator_sh.py
 ```
 
